@@ -1,0 +1,25 @@
+{
+  "name": "Chrom-X - DNA Analysis Platform",
+  "short_name": "Chrom-X",
+  "description": "Advanced bioinformatics-powered DNA analysis, mutation detection, and gamified genetics learning",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#22d3a0",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "apple touch icon"
+    }
+  ],
+  "categories": ["education", "medical", "science"]
+}
